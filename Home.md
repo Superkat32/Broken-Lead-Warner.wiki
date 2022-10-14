@@ -1,6 +1,11 @@
 #  Welcome to the Broken Lead Warner wiki!
 
-Broken Lead Warner has a small config that allows you to change a few things. You can change how the warning message is sent to you, change the volume of the warning sound, disable both the warning message/sound and just straight up disable the mod altogether. 
+Broken Lead Warner has a small config that allows you to change a few things. You can change how the warning message is sent to you, change the volume of the warning sound, disable both the warning message/sound and just straight up disable the mod altogether.
+
+## Modrinth
+Currently, Broken Lead Warner is only available on Modrinth. 
+
+https://modrinth.com/mod/broken-lead-warner
 
 ## Things to Note
 This mod only works in single player as of now. It was originally supposed to be a client side mod, but I couldn't get it working, so I've decided to let it be for now and work on something else. 

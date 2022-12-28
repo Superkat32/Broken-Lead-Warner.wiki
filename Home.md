@@ -8,7 +8,8 @@ Currently, Broken Lead Warner is only available on Modrinth.
 https://modrinth.com/mod/broken-lead-warner
 
 ## Things to Note
-This mod only works in single player as of now. It was originally supposed to be a client side mod, but I couldn't get it working, so I've decided to let it be for now and work on something else. 
+As of version 1.1.0, the mod is now client side and works on multiplayer, thanks to the amazing work of Enriath! ~~This mod only works in single player as of now. It was originally supposed to be a client side mod, but I couldn't get it working, so I've decided to let it be for now and work on something else.~~
+
 
 **Requires the Fabric API.**
 Mod Menu is required if you want to change the config.
@@ -29,10 +30,9 @@ Chat:
 
 
 ## Config and Warning Sound Subtitle
-What the config looks like:
+What the config looks like as of version 1.1.0:
 
-
-![config](https://user-images.githubusercontent.com/89557012/194677227-463b5d2c-6595-4c2c-aef9-1630bb3a4520.png)
+![config-1 1 0](https://user-images.githubusercontent.com/89557012/209755456-0e1103c5-5724-47dc-b880-114a393eddb0.png)
 
 What the warning sound subtitle looks like:
 
